@@ -13,7 +13,7 @@ interface Message {
   timestamp: Date
 }
 
-interface AIChat EnhancedProps {
+interface AIChatEnhancedProps {
   user: User
 }
 

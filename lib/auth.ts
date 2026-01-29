@@ -430,6 +430,24 @@ export function getUserById(userId: string): User | undefined {
   return DEMO_USERS.find(u => u.userId === userId);
 }
 
+export function getCurrentUser(): User | null {
+  if (typeof window === 'undefined') {
+    return null;
+  }
+
+  const userStr = localStorage.getItem('user');
+  if (!userStr) {
+    return null;
+  }
+
+  try {
+    const user = JSON.parse(userStr);
+    return user;
+  } catch {
+    return null;
+  }
+}
+
 // AI access level mapping based on plan
 export const AI_ACCESS_LEVELS = {
   basic: {
