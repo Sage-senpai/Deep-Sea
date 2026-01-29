@@ -1,0 +1,46 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+IMPLEMENTATION_SUMMARY.md
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+
+ Demo Credentials
+Basic Plan ($125 portfolio)
+
+Email: basic@deepsea.com
+Password: Basic123!
+Main User - Variety Plan ($24,750 portfolio)
+
+Email: user@deepsea.com
+Password: User123!
+Premium - Asset Plan ($185,750 portfolio)
+
+Email: asset@deepsea.com
+Password: Asset123!
+Admin
+
+Email: admin001@deepsea.com
+Password: Admin001@

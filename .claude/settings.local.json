@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(copy \"app\\\\dashboard\\\\page.tsx\" \"app\\\\dashboard\\\\page-original.tsx.bak\")",
+      "Bash(copy \"app\\\\dashboard\\\\page-enhanced.tsx\" \"app\\\\dashboard\\\\page.tsx\")",
+      "Bash(cmd /c \"copy app\\\\dashboard\\\\page.tsx app\\\\dashboard\\\\page-original.tsx.bak && copy app\\\\dashboard\\\\page-enhanced.tsx app\\\\dashboard\\\\page.tsx\")",
+      "Bash(npm run build:*)",
+      "Bash(powershell -Command \"Remove-Item -Path ''.next'' -Recurse -Force -ErrorAction SilentlyContinue; Write-Output ''Cache cleared''\")",
+      "Bash(npm run dev:*)",
+      "Bash(timeout /t 10 /nobreak)",
+      "Bash(timeout /t 15 /nobreak)",
+      "Bash(powershell -Command \"Remove-Item -Path ''.next\\\\dev\\\\lock'' -Force -ErrorAction SilentlyContinue; Write-Output ''Lock file removed''\")",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(powershell -Command \"Remove-Item -Path ''.next'' -Recurse -Force -ErrorAction SilentlyContinue; Write-Output ''Cache cleared completely''\")",
+      "Bash(dir /s /b \"c:\\\\Users\\\\USER\\\\deep-sea-investment\\\\app\\\\admin\")"
+    ]
+  }
+}
